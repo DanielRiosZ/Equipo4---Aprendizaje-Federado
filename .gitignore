@@ -1,0 +1,23 @@
+# Confidencial — código de división de datos
+data_splitter.py
+
+# Datos locales y metadatos (generados por data_splitter.py)
+data/
+
+# Modelos entrenados (binarios grandes)
+*.keras
+models/
+
+# Gráficas generadas por run_all.py
+plots/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+.env
+
